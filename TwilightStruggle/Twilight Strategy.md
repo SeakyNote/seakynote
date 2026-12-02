@@ -459,6 +459,170 @@ T1强力头条，否则是点数
 飞掉
 #### As US
 点，除非泥潭已打出且回合较早
-## Brush War
-
-
+### Brush War
+中期三大中立事件，考虑泰国、巴基斯坦、意大利
+### Arms Race
+权衡3点3分
+### Cuban Missile Crisis
+有利美国
+### Nuclear Subs
+#### As USSR
+最后行动轮打出，对手打出时，可以使用SALT，处理CIA
+AR6 核潜艇，AR7 CIA
+#### As US
+政变非洲
+### Quagmire
+#### As USSR
+配合红恐
+AR7打出或头条打出
+#### As US
+飞太空
+### SALT Negotiations
+解决卡核
+对付核潜艇
+多留一张牌
+美国AR7拿ABM，头条政变/调整欧洲
+### Bear Trap
+#### As USSR
+太空
+#### As US
+配合红恐
+AR7或头条
+### Summit
+1点
+### How I Learned to Stop Worrying
+处理自杀牌
+卡对手核
+阻止对手政变
+美国升到末动升到核5，偷分
+### Junta
+中期3神
+核2可以放点调整阵营
+### Kitchen Debates
+2分
+### Missile Envy
+苏联考虑埋葬，美国无脑用
+### We Will Bury You
+#### As USSR
+一般作点，事件打出前考虑联合国
+#### As US
+飞太空
+### Brezhnev Doctrine
+#### As USSR
+强头条
+#### As US
+末动打出
+### Portuguese Empire Crumbles
+事件较弱
+### South African Unrest
+#### As USSR
+视情况
+#### As US
+可以硬着头皮打出
+### Allende
+#### As USSR
+空降牌
+#### As US
+超控智利或控制秘鲁
+### Willy Brandt
+影响不大
+### Muslim Revolution
+威胁牌
+### ABM Treaty
+中期三神
+### Cultural Revolution
+#### As USSR
+取回中国牌；如果美国持有文化大革命，赶紧打出中国牌
+#### As US
+交出中国牌，白嫖；如果苏联持有文化大革命，就赶紧打出中国牌
+### Flower Power
+点数
+### U-2 Incident
+点数
+### OPEC
+#### As USSR
+相当于额外中东计分
+#### As US
+考虑留到第7回合弃掉
+### Lone Gunman
+#### As USSR
+放牌堆，7T后头条
+#### As US
+卡核牌
+### Colonial Rear Guards
+#### As USSR
+飞太空
+#### As US
+强事件
+### Panama Canal Returned
+空降强塞牌
+### Camp David Accords
+#### As USSR
+权衡上不上太空
+#### As US
+直接触发
+### Puppet Governments
+#### As USSR
+上太空
+#### As US
+一般事件
+### Grain Sales to Soviets
+#### As USSR
+上太空
+#### As US
+最强美国牌，头条牌
+### John Paul II Elected Pope
+#### As USSR
+上太空
+#### As US
+触发事件
+### Latin American Death Squads
+投机头条牌
+### OAS Founded
+美国强力事件
+### Nixon Plays the China Card
+#### As USSR
+上太空
+#### As US
+好事件
+### Sadat Expels Soviets
+#### As USSR
+烦人，但没办法
+#### As US
+好事件
+### Shuttle Diplomacy
+点数
+### The Voice of America
+#### As USSR
+太空
+#### As US
+10T AR7破坏力巨大
+### Liberation Theology
+#### As USSR
+强力头条
+#### As US
+太空
+### Ussuri River Skirmish
+#### As USSR
+太空
+#### As US
+有中国牌的情况下头条或AR7打出
+### “Ask Not What Your Country Can Do For You…”
+#### As USSR
+考虑AR7打出，但要考虑枪和计分牌
+#### As US
+救命牌，考虑跨回合保留
+### Alliance for Progress
+#### As USSR
+看分飞太空还是直接打出
+#### As US
+看分点数还是打出
+### “One Small Step…”
+VP
+### Che
+视情况影响强度
+### Our Man in Tehran
+#### As USSR
+能腾出行动点，上太空；直接打出也没什么问题
+#### As US
+非T6都可以考虑触发

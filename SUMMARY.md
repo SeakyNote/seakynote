@@ -13,6 +13,7 @@
 * [《C++ Core Guidelines》](CppCoreGuidelines/CppCoreGuidelines.md)
 * [装机](computer/装机.md)
 * [linux经验](Linux/experience.md)
+* [冷战热斗经验](TwilightStruggle/Twilight%20Strategy.md)
 * 《学会提问》
   + [正确提问的益处和方法](AskingRightQuestions/正确提问的益处和方法.md)
   + [论题和结论是什么](AskingRightQuestions/论题和结论是什么.md)
@@ -153,6 +154,7 @@
   * [2026年8月](monthly_work_exp/202608.md)
   * [2026年9月](monthly_work_exp/202609.md)
   * [2026年10月](monthly_work_exp/202610.md)
+  * [2026年11月](monthly_work_exp/202611.md)
 * 工作与学习经验(归档)
   + [C++理论](WORK/cppConcepts.md)
   + [C++用法](WORK/cppUsages.md)
